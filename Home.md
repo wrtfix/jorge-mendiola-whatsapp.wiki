@@ -13,6 +13,11 @@ El cual descargara todas las dependecias necesarias y si todo funciona correctam
 
 ![image](https://user-images.githubusercontent.com/2183911/173189894-654a3e29-7820-4ca7-af12-929bedeaafde.png)
 
+## Ejecución
+Para la ejecucion del proyecto se requiere tener liberado el puerto 8080 y ejecutar el siguiente comando:
+
+`$ mvn spring-boot:run`
+
 ## Base de Datos
 Para el guadado de la informacion se utilizara una base de datos H2 por la facilidad de intaciar y configurar. 
 A continuacion se detalla como acceder a la interfaza de la base de datos h2.
