@@ -30,6 +30,11 @@ user: sa
 
 password:
 
-
 ![image](https://user-images.githubusercontent.com/2183911/173189531-08ce776f-a794-4cc0-a1ca-e5c85fc8479d.png)
+
+## Diagrama de clases
+A continuacion se presenta la primera version del diagrama de clases.
+
+![Whatsapp drawio](https://user-images.githubusercontent.com/2183911/173197174-aea8594b-d508-4290-955b-fe708dfcf590.png)
+
 
