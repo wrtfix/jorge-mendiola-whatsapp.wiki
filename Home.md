@@ -37,4 +37,8 @@ A continuacion se presenta la primera version del diagrama de clases.
 
 ![Whatsapp drawio](https://user-images.githubusercontent.com/2183911/173197174-aea8594b-d508-4290-955b-fe708dfcf590.png)
 
+## Pruebas
+Si desea realizar pruebas de los diferentes elementos que componen la solucion ingrese a la siguiente URL:
+
+http://localhost:8080/swagger-ui/index.html
 
